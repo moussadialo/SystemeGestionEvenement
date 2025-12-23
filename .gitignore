@@ -1,0 +1,12 @@
+/Livrable1_Diallo_ElMounir.docx
+/rapportDuProjet.docx
+# Exécutables et binaires
+# *.exe
+# *.o
+# *.out
+
+# Dossiers VS Code
+.vscode/
+
+# Fichiers de données (Optionnel : retire le # si tu veux les ignorer)
+# *.txt

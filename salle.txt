@@ -1,0 +1,9 @@
+1;Salle info;Batiment B 102;45
+2;salle 34;Batiment C;33
+3;Amphiteatre A;Batiment A;300
+4;salle multimedia;Batiment A etage 2;55
+5;salle 1;B102;55
+6;sa;ds;3
+7;gf;gg;55
+8;astre;amphi astre;50
+9;Amphi A1;Bat B;55

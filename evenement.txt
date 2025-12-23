@@ -1,0 +1,5 @@
+ATEL;2;atelier cuisine;23/03/3030;44;-1;mariame;expert;microonde electrique;22;0
+CONF;3;formation sur la congnination;01/01/2026;30;-1;Bah Boubacar;ig2e;1
+1;moussa Diallo;jkklkkk;23;etudiant
+ATEL;5;Atelier en Python;28/12/2026;65;9;moussa diallo;intermediaire;pc portable;34;1
+1;Mariame diallo;diallo@gmail.c;45;vip
